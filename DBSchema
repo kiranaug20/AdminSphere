@@ -1,0 +1,15 @@
+
+Tasks Completed Today
+🔹 SQL Server Basics
+- Practiced core SQL clauses:
+- SELECT, WHERE, ORDER BY, GROUP BY, HAVING
+- INSERT, UPDATE, DELETE
+- Explored data types, constraints, and normalization principles
+🔹 Schema Design – Core Modules
+| Module | Tables Created | 
+| User Management | UserDetails, UserRoles, UserRoleMapping, LoginAudit | 
+| Admin Operations | Departments, BranchLocation, Designations, AuditLogs, SystemSettings | 
+| Leave Management | LeaveRequests, LeaveTypes, LeaveStatus, LeaveBalance | 
+
+
+
